@@ -1,0 +1,8 @@
+/frontend/node_modules/
+/vectorshift/
+
+__pycache__/
+*.log
+.env
+
+node_modules/
